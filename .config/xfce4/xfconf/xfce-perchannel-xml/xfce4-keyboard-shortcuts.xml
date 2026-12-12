@@ -37,6 +37,7 @@
       <property name="&lt;Alt&gt;F3" type="string" value="xfce4-appfinder"/>
       <property name="&lt;Super&gt;f" type="string" value="exo-open --launch FileManager"/>
       <property name="&lt;Super&gt;t" type="string" value="urxvt"/>
+      <property name="&lt;Super&gt;x" type="string" value="hefflogout"/>
       <property name="&lt;Super&gt;w" type="string" value="exo-open --launch WebBrowser"/>
       <property name="&lt;Super&gt;m" type="string" value="pragha"/>
       <property name="&lt;Super&gt;h" type="string" value="urxvt -T &apos;htop task manager&apos; -e htop"/>
@@ -44,7 +45,7 @@
       <property name="&lt;Primary&gt;&lt;Alt&gt;u" type="string" value="pavucontrol"/>
       <property name="&lt;Super&gt;Escape" type="string" value="xkill"/>
       <property name="&lt;Super&gt;Return" type="string" value="exo-open --launch TerminalEmulator"/>
-      <property name="&lt;Shift&gt;&lt;Super&gt;Return" type="string" value="pcmanfm"/>
+      <property name="&lt;Shift&gt;&lt;Super&gt;Return" type="string" value="thunar"/>
       <property name="&lt;Super&gt;F1" type="string" value="exo-open --launch webbrowser"/>
       <property name="&lt;Super&gt;F2" type="string" value="code"/>
       <property name="&lt;Super&gt;F3" type="string" value="inkscape"/>
@@ -52,12 +53,11 @@
       <property name="&lt;Super&gt;F5" type="string" value="meld"/>
       <property name="&lt;Super&gt;F6" type="string" value="vlc"/>
       <property name="&lt;Super&gt;F7" type="string" value="virtualbox"/>
-      <property name="&lt;Super&gt;F8" type="string" value="pcmanfm"/>
+      <property name="&lt;Super&gt;F8" type="string" value="thunar"/>
       <property name="&lt;Super&gt;F9" type="string" value="evolution"/>
       <property name="&lt;Super&gt;F10" type="string" value="spotify"/>
       <property name="&lt;Primary&gt;&lt;Alt&gt;m" type="string" value="xfce4-settings-manager"/>
-      <property name="&lt;Primary&gt;&lt;Alt&gt;v" type="string" value="brave"/>
-      <property name="&lt;Primary&gt;&lt;Alt&gt;b" type="string" value="pcmanfm"/>
+      <property name="&lt;Primary&gt;&lt;Alt&gt;b" type="string" value="thunar"/>
       <property name="&lt;Primary&gt;&lt;Alt&gt;w" type="string" value="code"/>
       <property name="&lt;Primary&gt;&lt;Alt&gt;s" type="string" value="spotify"/>
       <property name="&lt;Primary&gt;&lt;Alt&gt;c" type="string" value="catfish"/>
@@ -74,12 +74,11 @@
       <property name="&lt;Super&gt;F11" type="string" value="rofi -show drun -fullscreen"/>
       <property name="&lt;Primary&gt;Print" type="string" value="xfce4-screenshooter"/>
       <property name="&lt;Primary&gt;&lt;Alt&gt;Delete" type="string" value="xfce4-session-logout"/>
-      <property name="&lt;Primary&gt;&lt;Alt&gt;p" type="string" value="pamac-manager"/>
       <property name="F12" type="string" value="xfce4-terminal --drop-down"/>
       <property name="&lt;Super&gt;k" type="string" value="betterlockscreen -l dimblur"/>
       <property name="&lt;Super&gt;l" type="string" value="betterlockscreen -l dimblur"/>
       <property name="&lt;Shift&gt;&lt;Super&gt;d" type="string" value="dmenu_run -i -nb &apos;#191919&apos; -nf &apos;#f5dec9&apos; -sb &apos;#e49994&apos; -sf &apos;#2a315b&apos; -fn &apos;Roboto:bold:pixelsize=13&apos;"/>
-      <property name="&lt;Alt&gt;space" type="string" value="gmrun"/>
+      <property name="&lt;Alt&gt;space" type="string" value="rofi -show run"/>
     </property>
   </property>
   <property name="xfwm4" type="empty">

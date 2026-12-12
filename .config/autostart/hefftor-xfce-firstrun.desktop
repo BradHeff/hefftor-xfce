@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=HefftorLinux XFCE first run
+Comment=Puts the HefftorLinux wallpaper on every screen, then removes itself
+Exec=/usr/bin/hefftor-xfce-firstrun
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,25 @@
+#!/bin/sh
+#
+# First XFCE login for a new user: xfdesktop keeps one wallpaper per monitor
+# connector name (monitorVirtual-1, monitoreDP-1, monitorHDMI-A-1...), and the
+# names differ on every machine, so the skel config can't list them all. Set
+# the HefftorLinux wallpaper on every connected monitor, then remove the
+# autostart entry so it only runs once.
+#
+wallpaper=/usr/share/backgrounds/hefftorlinux_4k/stary-night.jpg
+autostart="${XDG_CONFIG_HOME:-$HOME/.config}/autostart/hefftor-xfce-firstrun.desktop"
+
+# xfdesktop needs a moment to register the monitors after login.
+sleep 3
+
+if [ -f "$wallpaper" ]; then
+    for monitor in $(xrandr --listactivemonitors 2>/dev/null | awk 'NR > 1 { print $NF }'); do
+        for ws in 0 1 2 3; do
+            base="/backdrop/screen0/monitor${monitor}/workspace${ws}"
+            xfconf-query -c xfce4-desktop -p "${base}/last-image" -n -t string -s "$wallpaper"
+            xfconf-query -c xfce4-desktop -p "${base}/image-style" -n -t int -s 5
+        done
+    done
+fi
+
+rm -f -- "$autostart"

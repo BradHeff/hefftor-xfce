@@ -4,10 +4,21 @@
 # connector name (monitorVirtual-1, monitoreDP-1, monitorHDMI-A-1...), and the
 # names differ on every machine, so the skel config can't list them all. Set
 # the HefftorLinux wallpaper on every connected monitor, then remove the
-# autostart entry so it only runs once.
+# autostart entry so it only runs once. It also sets the GNOME/libadwaita
+# dark style (see below).
 #
 wallpaper=/usr/share/backgrounds/hefftorlinux_4k/stary-night.jpg
 autostart="${XDG_CONFIG_HOME:-$HOME/.config}/autostart/hefftor-xfce-firstrun.desktop"
+
+# Firefox and GTK 4/libadwaita apps take light or dark from the
+# org.gnome.desktop.interface settings (through xdg-desktop-portal-gtk), not
+# from xsettings, so match them to the XFCE theme once. The user can change
+# them later in any app; this script never runs again.
+if command -v gsettings >/dev/null; then
+    gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+    gsettings set org.gnome.desktop.interface gtk-theme 'Hefftor-Dark'
+    gsettings set org.gnome.desktop.interface icon-theme 'Tela-purple-dark'
+fi
 
 # xfdesktop needs a moment to register the monitors after login.
 sleep 3
